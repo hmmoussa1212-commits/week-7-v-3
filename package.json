@@ -1,0 +1,9 @@
+{
+  "name": "week7-focus-app",
+  "version": "1.0.0",
+  "description": "Mobile-first Week 7 Focus App for GitHub Pages.",
+  "private": true,
+  "scripts": {
+    "start": "python -m http.server 8000"
+  }
+}
